@@ -1,0 +1,49 @@
+ESTRUTURA DE DADOS RELACIONAL (SQL)
+
+Características:
+• Utiliza tabelas com linhas e colunas
+• Relacionamentos entre tabelas através de chaves estrangeiras
+• Esquema rígido e pré-definido
+• Suporta ACID (Atomicidade, Consistência, Isolamento, Durabilidade)
+
+Vantagens:
+• Integridade referencial garantida
+• Consultas complexas com JOINs eficientes
+• Padronização e maturidade da tecnologia
+• Transações ACID garantem consistência dos dados
+• Ideal para dados estruturados e relacionamentos complexos
+
+Desvantagens:
+• Escalabilidade horizontal limitada
+• Esquema fixo dificulta mudanças estruturais
+• Pode ser mais lento para grandes volumes de dados não estruturados
+• Requer planejamento prévio do esquema
+
+ESTRUTURA DE DADOS NÃO RELACIONAL (NOSQL)
+
+Características:
+• Armazena dados em formatos flexíveis (documentos, chave-valor, grafos, colunas)
+• Sem esquema fixo (schema-less)
+• Escalabilidade horizontal facilitada
+• Tipos: Documento (MongoDB), Chave-Valor (Redis), Coluna (Cassandra), Grafo (Neo4j)
+
+Vantagens:
+• Alta escalabilidade horizontal
+• Flexibilidade no esquema de dados
+• Melhor performance para grandes volumes de dados
+• Ideal para dados não estruturados ou semi-estruturados
+• Facilita desenvolvimento ágil
+
+Desvantagens:
+• Menor consistência (eventual consistency)
+• Sem suporte nativo a JOINs complexos
+• Menor maturidade em algumas tecnologias
+• Pode ser mais difícil garantir integridade referencial
+• Curva de aprendizado para desenvolvedores acostumados com SQL
+
+QUANDO USAR CADA UM?
+
+SQL: Aplicações financeiras, sistemas de gestão empresarial, quando há necessidade de transações complexas e integridade referencial crítica.
+
+NoSQL: Aplicações web modernas, big data, sistemas de IoT, quando há necessidade de escalabilidade horizontal e flexibilidade no esquema.
+

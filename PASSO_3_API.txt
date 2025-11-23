@@ -1,0 +1,12 @@
+A API foi implementada utilizando Django REST Framework e está disponível no projeto criado. A API retorna os dados no formato JSON conforme especificado no Passo 2.
+
+Endpoint principal: http://localhost:8000/api/usuarios/
+
+A implementação inclui:
+• Modelo Usuario com campos nome e email
+• Serializer para converter os dados em JSON
+• ViewSet para gerenciar as operações CRUD
+• URLs configuradas para acesso à API
+
+Ao acessar o endpoint, a API retorna os dados dos usuários no formato JSON equivalente à tabela do Passo 2.
+
